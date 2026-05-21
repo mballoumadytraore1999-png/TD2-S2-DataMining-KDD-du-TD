@@ -1,0 +1,501 @@
+ID_Vente,Produit,Categorie,Quantite,Prix_Unitaire,Date_Vente,Ville,Total
+V001,Telephone,Electronique,1,300,2026-04-05,Nzerekore,300
+V002,Casque Audio,Accessoires,4,25,2026-01-18,Kindia,100
+V003,Camera,Electronique,2,200,2026-03-17,Faranah,400
+V004,Ordinateur Portable,Informatique,1,450,2026-01-12,Kankan,450
+V005,Casque Audio,Accessoires,9,25,2026-03-19,Conakry,225
+V006,Camera,Electronique,4,200,2026-04-02,Faranah,800
+V007,Casque Audio,Accessoires,8,25,2026-03-17,Nzerekore,200
+V008,Ordinateur Portable,Informatique,3,450,2026-03-31,Faranah,1350
+V009,Clavier,Informatique,5,35,2026-01-20,Kankan,175
+V010,Clavier,Informatique,2,35,2026-01-12,Faranah,70
+V011,Telephone,Electronique,6,300,2026-04-19,Boke,1800
+V012,Chargeur,Accessoires,5,10,2026-04-14,Conakry,50
+V013,Disque Dur,Informatique,9,80,2026-01-16,Faranah,720
+V014,Telephone,Electronique,9,300,2026-02-07,Boke,2700
+V015,Chargeur,Accessoires,4,10,2026-04-01,Kindia,40
+V016,Ordinateur Portable,Informatique,4,450,2026-04-09,Nzerekore,1800
+V017,Telephone,Electronique,4,300,2026-04-21,Kindia,1200
+V018,Tablette,Electronique,5,250,2026-02-28,Boke,1250
+V019,Imprimante,Informatique,6,120,2026-02-15,Kankan,720
+V020,Souris Sans Fil,Informatique,2,15,2026-03-19,Labe,30
+V021,Camera,Electronique,4,200,2026-01-21,Mamou,800
+V022,Tablette,Electronique,5,250,2026-04-29,Kankan,1250
+V023,Clavier,Informatique,1,35,2026-01-30,Conakry,35
+V024,Clavier,Informatique,7,35,2026-02-04,Kindia,245
+V025,Casque Audio,Accessoires,10,25,2026-04-23,Boke,250
+V026,Casque Audio,Accessoires,8,25,2026-02-20,Mamou,200
+V027,Imprimante,Informatique,5,120,2026-01-18,Kankan,600
+V028,Camera,Electronique,9,200,2026-02-03,Faranah,1800
+V029,Chargeur,Accessoires,7,10,2026-02-16,Kankan,70
+V030,Imprimante,Informatique,9,120,2026-03-05,Kindia,1080
+V031,Ordinateur Portable,Informatique,2,450,2026-01-20,Labe,900
+V032,Tablette,Electronique,10,250,2026-01-09,Faranah,2500
+V033,Tablette,Electronique,10,250,2026-03-01,Nzerekore,2500
+V034,Camera,Electronique,1,200,2026-03-29,Kindia,200
+V035,Camera,Electronique,5,200,2026-04-09,Boke,1000
+V036,Telephone,Electronique,5,300,2026-02-25,Labe,1500
+V037,Disque Dur,Informatique,1,80,2026-04-03,Nzerekore,80
+V038,Camera,Electronique,3,200,2026-03-06,Kindia,600
+V039,Souris Sans Fil,Informatique,9,15,2026-03-19,Kankan,135
+V040,Imprimante,Informatique,6,120,2026-04-08,Labe,720
+V041,Camera,Electronique,9,200,2026-04-28,Conakry,1800
+V042,Chargeur,Accessoires,6,10,2026-03-04,Conakry,60
+V043,Telephone,Electronique,6,300,2026-04-23,Nzerekore,1800
+V044,Casque Audio,Accessoires,1,25,2026-01-31,Kindia,25
+V045,Telephone,Electronique,8,300,2026-04-15,Kindia,2400
+V046,Camera,Electronique,3,200,2026-01-17,Mamou,600
+V047,Camera,Electronique,3,200,2026-02-03,Faranah,600
+V048,Casque Audio,Accessoires,9,25,2026-04-07,Kankan,225
+V049,Souris Sans Fil,Informatique,7,15,2026-03-27,Boke,105
+V050,Disque Dur,Informatique,9,80,2026-02-27,Kindia,720
+V051,Casque Audio,Accessoires,4,25,2026-01-09,Boke,100
+V052,Ordinateur Portable,Informatique,10,450,2026-03-12,Kankan,4500
+V053,Chargeur,Accessoires,4,10,2026-01-01,Kindia,40
+V054,Ordinateur Portable,Informatique,4,450,2026-01-09,Conakry,1800
+V055,Clavier,Informatique,2,35,2026-03-07,Kankan,70
+V056,Souris Sans Fil,Informatique,8,15,2026-01-28,Labe,120
+V057,Chargeur,Accessoires,10,10,2026-03-02,Kankan,100
+V058,Disque Dur,Informatique,7,80,2026-01-25,Kindia,560
+V059,Telephone,Electronique,7,300,2026-02-15,Faranah,2100
+V060,Tablette,Electronique,8,250,2026-04-21,Conakry,2000
+V061,Telephone,Electronique,1,300,2026-02-21,Boke,300
+V062,Telephone,Electronique,4,300,2026-01-25,Kankan,1200
+V063,Camera,Electronique,8,200,2026-01-18,Faranah,1600
+V064,Imprimante,Informatique,5,120,2026-03-01,Kankan,600
+V065,Telephone,Electronique,8,300,2026-04-14,Kindia,2400
+V066,Ordinateur Portable,Informatique,9,450,2026-04-18,Conakry,4050
+V067,Telephone,Electronique,4,300,2026-01-22,Faranah,1200
+V068,Disque Dur,Informatique,8,80,2026-01-28,Faranah,640
+V069,Ordinateur Portable,Informatique,3,450,2026-02-18,Conakry,1350
+V070,Tablette,Electronique,5,250,2026-04-29,Mamou,1250
+V071,Souris Sans Fil,Informatique,7,15,2026-03-31,Mamou,105
+V072,Imprimante,Informatique,4,120,2026-02-07,Kankan,480
+V073,Ordinateur Portable,Informatique,10,450,2026-04-05,Conakry,4500
+V074,Clavier,Informatique,1,35,2026-01-07,Mamou,35
+V075,Camera,Electronique,9,200,2026-01-21,Conakry,1800
+V076,Camera,Electronique,2,200,2026-04-19,Labe,400
+V077,Telephone,Electronique,10,300,2026-01-09,Kankan,3000
+V078,Tablette,Electronique,2,250,2026-05-01,Kankan,500
+V079,Chargeur,Accessoires,10,10,2026-01-06,Kindia,100
+V080,Tablette,Electronique,10,250,2026-03-14,Boke,2500
+V081,Souris Sans Fil,Informatique,4,15,2026-03-27,Boke,60
+V082,Casque Audio,Accessoires,5,25,2026-02-20,Labe,125
+V083,Souris Sans Fil,Informatique,8,15,2026-02-10,Kindia,120
+V084,Ordinateur Portable,Informatique,8,450,2026-03-21,Kindia,3600
+V085,Telephone,Electronique,9,300,2026-01-28,Nzerekore,2700
+V086,Imprimante,Informatique,6,120,2026-04-23,Kindia,720
+V087,Casque Audio,Accessoires,6,25,2026-02-06,Labe,150
+V088,Disque Dur,Informatique,9,80,2026-04-01,Nzerekore,720
+V089,Chargeur,Accessoires,9,10,2026-01-02,Nzerekore,90
+V090,Telephone,Electronique,3,300,2026-02-03,Kindia,900
+V091,Telephone,Electronique,9,300,2026-01-20,Nzerekore,2700
+V092,Souris Sans Fil,Informatique,10,15,2026-01-27,Boke,150
+V093,Casque Audio,Accessoires,5,25,2026-03-06,Mamou,125
+V094,Souris Sans Fil,Informatique,1,15,2026-01-12,Faranah,15
+V095,Souris Sans Fil,Informatique,1,15,2026-01-01,Boke,15
+V096,Imprimante,Informatique,5,120,2026-01-21,Mamou,600
+V097,Camera,Electronique,7,200,2026-03-13,Conakry,1400
+V098,Telephone,Electronique,2,300,2026-05-01,Labe,600
+V099,Camera,Electronique,1,200,2026-04-17,Boke,200
+V100,Chargeur,Accessoires,9,10,2026-01-19,Faranah,90
+V101,Imprimante,Informatique,1,120,2026-02-09,Boke,120
+V102,Ordinateur Portable,Informatique,6,450,2026-01-27,Kankan,2700
+V103,Telephone,Electronique,6,300,2026-04-10,Faranah,1800
+V104,Chargeur,Accessoires,3,10,2026-04-29,Kankan,30
+V105,Imprimante,Informatique,3,120,2026-04-23,Faranah,360
+V106,Ordinateur Portable,Informatique,3,450,2026-04-05,Boke,1350
+V107,Tablette,Electronique,4,250,2026-02-04,Labe,1000
+V108,Telephone,Electronique,7,300,2026-04-22,Conakry,2100
+V109,Disque Dur,Informatique,4,80,2026-01-26,Mamou,320
+V110,Clavier,Informatique,5,35,2026-04-16,Kankan,175
+V111,Casque Audio,Accessoires,1,25,2026-03-26,Kankan,25
+V112,Tablette,Electronique,6,250,2026-02-05,Kindia,1500
+V113,Souris Sans Fil,Informatique,6,15,2026-03-24,Faranah,90
+V114,Camera,Electronique,6,200,2026-05-01,Conakry,1200
+V115,Telephone,Electronique,5,300,2026-01-23,Nzerekore,1500
+V116,Ordinateur Portable,Informatique,2,450,2026-03-18,Faranah,900
+V117,Clavier,Informatique,6,35,2026-02-25,Kindia,210
+V118,Tablette,Electronique,10,250,2026-01-25,Nzerekore,2500
+V119,Ordinateur Portable,Informatique,7,450,2026-01-01,Kankan,3150
+V120,Clavier,Informatique,7,35,2026-01-09,Boke,245
+V121,Chargeur,Accessoires,6,10,2026-03-26,Kindia,60
+V122,Souris Sans Fil,Informatique,9,15,2026-02-09,Faranah,135
+V123,Clavier,Informatique,7,35,2026-03-31,Nzerekore,245
+V124,Camera,Electronique,3,200,2026-01-25,Faranah,600
+V125,Tablette,Electronique,3,250,2026-03-20,Nzerekore,750
+V126,Tablette,Electronique,9,250,2026-04-17,Conakry,2250
+V127,Souris Sans Fil,Informatique,5,15,2026-01-27,Faranah,75
+V128,Chargeur,Accessoires,10,10,2026-03-25,Boke,100
+V129,Disque Dur,Informatique,8,80,2026-02-26,Kankan,640
+V130,Camera,Electronique,8,200,2026-04-12,Labe,1600
+V131,Telephone,Electronique,5,300,2026-03-07,Boke,1500
+V132,Telephone,Electronique,4,300,2026-03-28,Nzerekore,1200
+V133,Casque Audio,Accessoires,4,25,2026-01-19,Conakry,100
+V134,Ordinateur Portable,Informatique,4,450,2026-03-02,Kindia,1800
+V135,Disque Dur,Informatique,7,80,2026-04-24,Kankan,560
+V136,Tablette,Electronique,8,250,2026-02-21,Kankan,2000
+V137,Imprimante,Informatique,1,120,2026-04-25,Kindia,120
+V138,Tablette,Electronique,4,250,2026-01-23,Mamou,1000
+V139,Ordinateur Portable,Informatique,9,450,2026-02-01,Kindia,4050
+V140,Disque Dur,Informatique,3,80,2026-04-13,Mamou,240
+V141,Camera,Electronique,9,200,2026-03-18,Boke,1800
+V142,Disque Dur,Informatique,10,80,2026-04-15,Faranah,800
+V143,Camera,Electronique,8,200,2026-04-25,Labe,1600
+V144,Disque Dur,Informatique,8,80,2026-02-03,Kankan,640
+V145,Souris Sans Fil,Informatique,9,15,2026-03-04,Kankan,135
+V146,Souris Sans Fil,Informatique,8,15,2026-01-10,Nzerekore,120
+V147,Casque Audio,Accessoires,5,25,2026-02-12,Boke,125
+V148,Camera,Electronique,2,200,2026-01-18,Labe,400
+V149,Casque Audio,Accessoires,7,25,2026-03-30,Labe,175
+V150,Casque Audio,Accessoires,2,25,2026-02-23,Faranah,50
+V151,Clavier,Informatique,9,35,2026-03-01,Faranah,315
+V152,Ordinateur Portable,Informatique,4,450,2026-04-17,Faranah,1800
+V153,Tablette,Electronique,10,250,2026-03-31,Conakry,2500
+V154,Chargeur,Accessoires,7,10,2026-03-03,Conakry,70
+V155,Clavier,Informatique,5,35,2026-04-07,Faranah,175
+V156,Tablette,Electronique,9,250,2026-04-06,Kankan,2250
+V157,Disque Dur,Informatique,4,80,2026-02-04,Faranah,320
+V158,Disque Dur,Informatique,1,80,2026-02-19,Boke,80
+V159,Tablette,Electronique,3,250,2026-04-18,Mamou,750
+V160,Imprimante,Informatique,10,120,2026-03-10,Conakry,1200
+V161,Tablette,Electronique,10,250,2026-03-14,Conakry,2500
+V162,Telephone,Electronique,7,300,2026-01-18,Mamou,2100
+V163,Imprimante,Informatique,1,120,2026-02-03,Faranah,120
+V164,Clavier,Informatique,4,35,2026-02-28,Boke,140
+V165,Clavier,Informatique,7,35,2026-02-05,Faranah,245
+V166,Souris Sans Fil,Informatique,2,15,2026-03-02,Conakry,30
+V167,Camera,Electronique,1,200,2026-02-14,Kankan,200
+V168,Telephone,Electronique,1,300,2026-04-07,Conakry,300
+V169,Casque Audio,Accessoires,4,25,2026-04-18,Conakry,100
+V170,Chargeur,Accessoires,3,10,2026-01-31,Labe,30
+V171,Disque Dur,Informatique,2,80,2026-03-14,Kankan,160
+V172,Disque Dur,Informatique,5,80,2026-04-09,Boke,400
+V173,Imprimante,Informatique,10,120,2026-03-19,Kindia,1200
+V174,Imprimante,Informatique,5,120,2026-01-14,Conakry,600
+V175,Souris Sans Fil,Informatique,10,15,2026-03-28,Faranah,150
+V176,Tablette,Electronique,4,250,2026-01-10,Kankan,1000
+V177,Telephone,Electronique,5,300,2026-04-19,Kindia,1500
+V178,Chargeur,Accessoires,1,10,2026-02-14,Faranah,10
+V179,Clavier,Informatique,2,35,2026-03-06,Boke,70
+V180,Ordinateur Portable,Informatique,7,450,2026-04-16,Mamou,3150
+V181,Telephone,Electronique,7,300,2026-02-16,Mamou,2100
+V182,Imprimante,Informatique,7,120,2026-01-23,Nzerekore,840
+V183,Chargeur,Accessoires,9,10,2026-04-10,Mamou,90
+V184,Disque Dur,Informatique,7,80,2026-04-16,Nzerekore,560
+V185,Clavier,Informatique,4,35,2026-04-17,Kindia,140
+V186,Souris Sans Fil,Informatique,8,15,2026-02-01,Mamou,120
+V187,Chargeur,Accessoires,10,10,2026-03-27,Faranah,100
+V188,Clavier,Informatique,1,35,2026-03-05,Boke,35
+V189,Imprimante,Informatique,8,120,2026-01-28,Boke,960
+V190,Souris Sans Fil,Informatique,6,15,2026-02-05,Nzerekore,90
+V191,Camera,Electronique,1,200,2026-03-08,Kankan,200
+V192,Telephone,Electronique,4,300,2026-04-03,Faranah,1200
+V193,Disque Dur,Informatique,9,80,2026-04-08,Kankan,720
+V194,Disque Dur,Informatique,8,80,2026-02-27,Conakry,640
+V195,Telephone,Electronique,5,300,2026-01-29,Faranah,1500
+V196,Casque Audio,Accessoires,5,25,2026-03-26,Boke,125
+V197,Disque Dur,Informatique,9,80,2026-03-09,Boke,720
+V198,Tablette,Electronique,9,250,2026-02-12,Boke,2250
+V199,Disque Dur,Informatique,5,80,2026-02-09,Nzerekore,400
+V200,Casque Audio,Accessoires,2,25,2026-04-03,Kankan,50
+V201,Clavier,Informatique,2,35,2026-04-06,Labe,70
+V202,Casque Audio,Accessoires,4,25,2026-04-05,Mamou,100
+V203,Souris Sans Fil,Informatique,10,15,2026-04-08,Nzerekore,150
+V204,Telephone,Electronique,4,300,2026-02-07,Kankan,1200
+V205,Clavier,Informatique,3,35,2026-02-08,Conakry,105
+V206,Camera,Electronique,3,200,2026-02-05,Conakry,600
+V207,Ordinateur Portable,Informatique,9,450,2026-02-07,Labe,4050
+V208,Disque Dur,Informatique,2,80,2026-04-22,Conakry,160
+V209,Chargeur,Accessoires,5,10,2026-03-02,Mamou,50
+V210,Disque Dur,Informatique,6,80,2026-01-24,Conakry,480
+V211,Souris Sans Fil,Informatique,8,15,2026-01-15,Kindia,120
+V212,Tablette,Electronique,8,250,2026-01-10,Conakry,2000
+V213,Imprimante,Informatique,3,120,2026-04-14,Nzerekore,360
+V214,Telephone,Electronique,4,300,2026-01-16,Faranah,1200
+V215,Chargeur,Accessoires,10,10,2026-04-12,Kankan,100
+V216,Camera,Electronique,7,200,2026-02-27,Mamou,1400
+V217,Souris Sans Fil,Informatique,10,15,2026-02-24,Nzerekore,150
+V218,Chargeur,Accessoires,10,10,2026-01-08,Kindia,100
+V219,Casque Audio,Accessoires,4,25,2026-02-03,Kindia,100
+V220,Imprimante,Informatique,4,120,2026-01-23,Kindia,480
+V221,Imprimante,Informatique,1,120,2026-02-22,Mamou,120
+V222,Chargeur,Accessoires,8,10,2026-02-07,Conakry,80
+V223,Casque Audio,Accessoires,5,25,2026-04-01,Nzerekore,125
+V224,Disque Dur,Informatique,2,80,2026-03-29,Kankan,160
+V225,Souris Sans Fil,Informatique,10,15,2026-03-26,Kankan,150
+V226,Tablette,Electronique,2,250,2026-03-11,Kankan,500
+V227,Imprimante,Informatique,5,120,2026-04-16,Labe,600
+V228,Telephone,Electronique,1,300,2026-01-22,Nzerekore,300
+V229,Chargeur,Accessoires,10,10,2026-04-28,Nzerekore,100
+V230,Disque Dur,Informatique,2,80,2026-03-01,Nzerekore,160
+V231,Tablette,Electronique,5,250,2026-03-06,Mamou,1250
+V232,Disque Dur,Informatique,2,80,2026-03-18,Conakry,160
+V233,Tablette,Electronique,6,250,2026-03-19,Nzerekore,1500
+V234,Ordinateur Portable,Informatique,2,450,2026-01-30,Conakry,900
+V235,Souris Sans Fil,Informatique,10,15,2026-01-06,Labe,150
+V236,Disque Dur,Informatique,9,80,2026-03-25,Mamou,720
+V237,Souris Sans Fil,Informatique,3,15,2026-03-16,Faranah,45
+V238,Disque Dur,Informatique,2,80,2026-03-02,Boke,160
+V239,Tablette,Electronique,6,250,2026-02-11,Kindia,1500
+V240,Imprimante,Informatique,6,120,2026-02-22,Mamou,720
+V241,Souris Sans Fil,Informatique,7,15,2026-04-15,Conakry,105
+V242,Disque Dur,Informatique,2,80,2026-02-10,Nzerekore,160
+V243,Clavier,Informatique,2,35,2026-04-09,Faranah,70
+V244,Camera,Electronique,1,200,2026-03-26,Mamou,200
+V245,Tablette,Electronique,1,250,2026-01-25,Boke,250
+V246,Chargeur,Accessoires,8,10,2026-03-22,Mamou,80
+V247,Ordinateur Portable,Informatique,4,450,2026-02-04,Labe,1800
+V248,Souris Sans Fil,Informatique,8,15,2026-04-23,Mamou,120
+V249,Telephone,Electronique,1,300,2026-03-22,Kankan,300
+V250,Imprimante,Informatique,5,120,2026-03-12,Conakry,600
+V251,Camera,Electronique,7,200,2026-01-12,Kankan,1400
+V252,Telephone,Electronique,8,300,2026-01-16,Labe,2400
+V253,Disque Dur,Informatique,5,80,2026-03-07,Nzerekore,400
+V254,Tablette,Electronique,8,250,2026-03-02,Kankan,2000
+V255,Disque Dur,Informatique,9,80,2026-01-19,Faranah,720
+V256,Casque Audio,Accessoires,10,25,2026-03-07,Labe,250
+V257,Telephone,Electronique,5,300,2026-04-09,Faranah,1500
+V258,Clavier,Informatique,9,35,2026-02-04,Conakry,315
+V259,Souris Sans Fil,Informatique,5,15,2026-04-18,Mamou,75
+V260,Imprimante,Informatique,8,120,2026-03-10,Mamou,960
+V261,Clavier,Informatique,6,35,2026-03-12,Faranah,210
+V262,Disque Dur,Informatique,6,80,2026-04-22,Kankan,480
+V263,Casque Audio,Accessoires,10,25,2026-02-19,Kankan,250
+V264,Tablette,Electronique,1,250,2026-02-10,Mamou,250
+V265,Tablette,Electronique,7,250,2026-03-26,Labe,1750
+V266,Disque Dur,Informatique,1,80,2026-01-17,Boke,80
+V267,Telephone,Electronique,8,300,2026-01-13,Mamou,2400
+V268,Ordinateur Portable,Informatique,3,450,2026-02-22,Labe,1350
+V269,Telephone,Electronique,8,300,2026-04-11,Nzerekore,2400
+V270,Clavier,Informatique,10,35,2026-03-30,Faranah,350
+V271,Telephone,Electronique,6,300,2026-04-20,Faranah,1800
+V272,Clavier,Informatique,8,35,2026-04-22,Conakry,280
+V273,Chargeur,Accessoires,2,10,2026-01-31,Nzerekore,20
+V274,Casque Audio,Accessoires,2,25,2026-02-25,Kindia,50
+V275,Telephone,Electronique,8,300,2026-01-22,Nzerekore,2400
+V276,Ordinateur Portable,Informatique,1,450,2026-02-11,Conakry,450
+V277,Souris Sans Fil,Informatique,6,15,2026-02-17,Faranah,90
+V278,Imprimante,Informatique,4,120,2026-03-09,Faranah,480
+V279,Chargeur,Accessoires,3,10,2026-01-22,Labe,30
+V280,Telephone,Electronique,10,300,2026-04-22,Faranah,3000
+V281,Chargeur,Accessoires,4,10,2026-03-05,Labe,40
+V282,Casque Audio,Accessoires,8,25,2026-03-23,Nzerekore,200
+V283,Disque Dur,Informatique,5,80,2026-03-27,Conakry,400
+V284,Disque Dur,Informatique,5,80,2026-03-28,Labe,400
+V285,Telephone,Electronique,8,300,2026-05-01,Boke,2400
+V286,Chargeur,Accessoires,5,10,2026-03-23,Faranah,50
+V287,Souris Sans Fil,Informatique,8,15,2026-04-19,Nzerekore,120
+V288,Casque Audio,Accessoires,7,25,2026-04-20,Mamou,175
+V289,Telephone,Electronique,4,300,2026-02-18,Boke,1200
+V290,Chargeur,Accessoires,5,10,2026-03-31,Nzerekore,50
+V291,Ordinateur Portable,Informatique,7,450,2026-02-05,Conakry,3150
+V292,Chargeur,Accessoires,1,10,2026-04-27,Mamou,10
+V293,Souris Sans Fil,Informatique,4,15,2026-03-19,Boke,60
+V294,Casque Audio,Accessoires,4,25,2026-03-21,Nzerekore,100
+V295,Imprimante,Informatique,2,120,2026-04-26,Conakry,240
+V296,Souris Sans Fil,Informatique,8,15,2026-01-05,Boke,120
+V297,Imprimante,Informatique,2,120,2026-04-27,Nzerekore,240
+V298,Clavier,Informatique,7,35,2026-01-23,Kankan,245
+V299,Imprimante,Informatique,9,120,2026-04-23,Boke,1080
+V300,Camera,Electronique,9,200,2026-04-27,Nzerekore,1800
+V301,Imprimante,Informatique,5,120,2026-04-27,Mamou,600
+V302,Souris Sans Fil,Informatique,6,15,2026-04-13,Kindia,90
+V303,Disque Dur,Informatique,2,80,2026-01-19,Kankan,160
+V304,Tablette,Electronique,9,250,2026-02-16,Kindia,2250
+V305,Tablette,Electronique,1,250,2026-02-03,Kindia,250
+V306,Disque Dur,Informatique,6,80,2026-03-28,Nzerekore,480
+V307,Chargeur,Accessoires,7,10,2026-04-16,Boke,70
+V308,Telephone,Electronique,4,300,2026-03-02,Conakry,1200
+V309,Chargeur,Accessoires,9,10,2026-02-11,Kankan,90
+V310,Telephone,Electronique,8,300,2026-04-27,Nzerekore,2400
+V311,Tablette,Electronique,2,250,2026-01-18,Conakry,500
+V312,Ordinateur Portable,Informatique,5,450,2026-03-05,Kindia,2250
+V313,Telephone,Electronique,4,300,2026-04-24,Labe,1200
+V314,Tablette,Electronique,8,250,2026-02-17,Faranah,2000
+V315,Chargeur,Accessoires,3,10,2026-04-24,Faranah,30
+V316,Telephone,Electronique,8,300,2026-03-20,Faranah,2400
+V317,Souris Sans Fil,Informatique,1,15,2026-03-30,Boke,15
+V318,Casque Audio,Accessoires,8,25,2026-02-26,Kankan,200
+V319,Clavier,Informatique,2,35,2026-03-29,Boke,70
+V320,Camera,Electronique,6,200,2026-01-08,Faranah,1200
+V321,Souris Sans Fil,Informatique,4,15,2026-01-16,Mamou,60
+V322,Telephone,Electronique,4,300,2026-03-24,Conakry,1200
+V323,Ordinateur Portable,Informatique,6,450,2026-02-01,Labe,2700
+V324,Chargeur,Accessoires,4,10,2026-01-09,Kankan,40
+V325,Chargeur,Accessoires,4,10,2026-04-15,Kankan,40
+V326,Clavier,Informatique,3,35,2026-04-11,Conakry,105
+V327,Souris Sans Fil,Informatique,3,15,2026-01-17,Nzerekore,45
+V328,Imprimante,Informatique,2,120,2026-03-26,Conakry,240
+V329,Imprimante,Informatique,1,120,2026-02-15,Kankan,120
+V330,Chargeur,Accessoires,6,10,2026-01-03,Labe,60
+V331,Souris Sans Fil,Informatique,1,15,2026-01-17,Faranah,15
+V332,Camera,Electronique,2,200,2026-04-06,Kindia,400
+V333,Disque Dur,Informatique,8,80,2026-04-10,Boke,640
+V334,Camera,Electronique,10,200,2026-01-14,Mamou,2000
+V335,Camera,Electronique,4,200,2026-03-20,Conakry,800
+V336,Camera,Electronique,5,200,2026-02-28,Conakry,1000
+V337,Ordinateur Portable,Informatique,8,450,2026-04-19,Faranah,3600
+V338,Tablette,Electronique,2,250,2026-03-04,Mamou,500
+V339,Telephone,Electronique,2,300,2026-02-11,Labe,600
+V340,Telephone,Electronique,3,300,2026-02-05,Boke,900
+V341,Tablette,Electronique,10,250,2026-03-09,Nzerekore,2500
+V342,Disque Dur,Informatique,9,80,2026-03-19,Faranah,720
+V343,Telephone,Electronique,2,300,2026-04-20,Kankan,600
+V344,Tablette,Electronique,8,250,2026-04-24,Kankan,2000
+V345,Tablette,Electronique,6,250,2026-04-16,Mamou,1500
+V346,Tablette,Electronique,7,250,2026-04-04,Kindia,1750
+V347,Clavier,Informatique,7,35,2026-02-10,Nzerekore,245
+V348,Clavier,Informatique,3,35,2026-03-29,Mamou,105
+V349,Telephone,Electronique,2,300,2026-04-17,Kindia,600
+V350,Telephone,Electronique,7,300,2026-01-13,Boke,2100
+V351,Imprimante,Informatique,9,120,2026-01-08,Boke,1080
+V352,Telephone,Electronique,7,300,2026-02-15,Faranah,2100
+V353,Ordinateur Portable,Informatique,5,450,2026-03-18,Nzerekore,2250
+V354,Clavier,Informatique,2,35,2026-03-15,Kankan,70
+V355,Imprimante,Informatique,8,120,2026-01-29,Kindia,960
+V356,Clavier,Informatique,9,35,2026-02-17,Kindia,315
+V357,Souris Sans Fil,Informatique,10,15,2026-01-29,Faranah,150
+V358,Camera,Electronique,10,200,2026-03-20,Conakry,2000
+V359,Chargeur,Accessoires,5,10,2026-01-04,Labe,50
+V360,Souris Sans Fil,Informatique,5,15,2026-04-28,Boke,75
+V361,Clavier,Informatique,1,35,2026-01-24,Labe,35
+V362,Chargeur,Accessoires,7,10,2026-01-09,Labe,70
+V363,Ordinateur Portable,Informatique,2,450,2026-04-06,Kankan,900
+V364,Tablette,Electronique,7,250,2026-02-28,Boke,1750
+V365,Imprimante,Informatique,6,120,2026-02-09,Boke,720
+V366,Chargeur,Accessoires,10,10,2026-01-11,Conakry,100
+V367,Imprimante,Informatique,3,120,2026-04-07,Conakry,360
+V368,Telephone,Electronique,5,300,2026-02-26,Faranah,1500
+V369,Disque Dur,Informatique,10,80,2026-02-26,Faranah,800
+V370,Souris Sans Fil,Informatique,4,15,2026-04-07,Kindia,60
+V371,Clavier,Informatique,7,35,2026-01-15,Nzerekore,245
+V372,Chargeur,Accessoires,8,10,2026-03-09,Nzerekore,80
+V373,Ordinateur Portable,Informatique,4,450,2026-02-20,Conakry,1800
+V374,Ordinateur Portable,Informatique,4,450,2026-02-08,Kankan,1800
+V375,Imprimante,Informatique,5,120,2026-02-07,Boke,600
+V376,Telephone,Electronique,1,300,2026-03-05,Faranah,300
+V377,Imprimante,Informatique,3,120,2026-02-18,Kankan,360
+V378,Camera,Electronique,9,200,2026-04-17,Boke,1800
+V379,Telephone,Electronique,7,300,2026-04-21,Conakry,2100
+V380,Tablette,Electronique,1,250,2026-02-28,Kindia,250
+V381,Clavier,Informatique,10,35,2026-02-24,Faranah,350
+V382,Tablette,Electronique,5,250,2026-01-15,Faranah,1250
+V383,Ordinateur Portable,Informatique,6,450,2026-01-22,Mamou,2700
+V384,Clavier,Informatique,2,35,2026-02-25,Kindia,70
+V385,Casque Audio,Accessoires,7,25,2026-03-17,Faranah,175
+V386,Camera,Electronique,2,200,2026-02-20,Nzerekore,400
+V387,Clavier,Informatique,4,35,2026-02-12,Labe,140
+V388,Telephone,Electronique,9,300,2026-03-23,Kindia,2700
+V389,Camera,Electronique,9,200,2026-01-25,Boke,1800
+V390,Clavier,Informatique,3,35,2026-01-31,Kindia,105
+V391,Imprimante,Informatique,5,120,2026-01-26,Labe,600
+V392,Chargeur,Accessoires,3,10,2026-04-08,Kindia,30
+V393,Imprimante,Informatique,8,120,2026-03-01,Mamou,960
+V394,Chargeur,Accessoires,10,10,2026-02-11,Boke,100
+V395,Imprimante,Informatique,8,120,2026-01-09,Mamou,960
+V396,Disque Dur,Informatique,5,80,2026-04-12,Nzerekore,400
+V397,Chargeur,Accessoires,1,10,2026-02-15,Kindia,10
+V398,Souris Sans Fil,Informatique,8,15,2026-02-27,Conakry,120
+V399,Ordinateur Portable,Informatique,6,450,2026-04-17,Nzerekore,2700
+V400,Telephone,Electronique,2,300,2026-03-20,Faranah,600
+V401,Disque Dur,Informatique,10,80,2026-03-12,Conakry,800
+V402,Disque Dur,Informatique,10,80,2026-03-25,Kankan,800
+V403,Clavier,Informatique,10,35,2026-03-02,Labe,350
+V404,Ordinateur Portable,Informatique,8,450,2026-01-14,Boke,3600
+V405,Telephone,Electronique,9,300,2026-03-24,Labe,2700
+V406,Ordinateur Portable,Informatique,4,450,2026-04-01,Mamou,1800
+V407,Disque Dur,Informatique,9,80,2026-03-08,Labe,720
+V408,Clavier,Informatique,6,35,2026-04-28,Nzerekore,210
+V409,Tablette,Electronique,7,250,2026-04-10,Boke,1750
+V410,Chargeur,Accessoires,1,10,2026-04-12,Boke,10
+V411,Telephone,Electronique,6,300,2026-01-13,Faranah,1800
+V412,Souris Sans Fil,Informatique,5,15,2026-04-03,Labe,75
+V413,Clavier,Informatique,2,35,2026-03-16,Labe,70
+V414,Clavier,Informatique,5,35,2026-03-25,Faranah,175
+V415,Imprimante,Informatique,10,120,2026-04-01,Kindia,1200
+V416,Souris Sans Fil,Informatique,9,15,2026-02-18,Boke,135
+V417,Imprimante,Informatique,9,120,2026-01-12,Faranah,1080
+V418,Camera,Electronique,6,200,2026-01-03,Boke,1200
+V419,Souris Sans Fil,Informatique,3,15,2026-01-28,Boke,45
+V420,Disque Dur,Informatique,4,80,2026-01-29,Labe,320
+V421,Imprimante,Informatique,2,120,2026-02-07,Kindia,240
+V422,Camera,Electronique,9,200,2026-04-17,Conakry,1800
+V423,Clavier,Informatique,10,35,2026-01-17,Faranah,350
+V424,Imprimante,Informatique,3,120,2026-01-24,Labe,360
+V425,Disque Dur,Informatique,1,80,2026-02-22,Boke,80
+V426,Casque Audio,Accessoires,8,25,2026-03-20,Nzerekore,200
+V427,Disque Dur,Informatique,4,80,2026-03-10,Kankan,320
+V428,Souris Sans Fil,Informatique,8,15,2026-04-26,Kankan,120
+V429,Clavier,Informatique,10,35,2026-02-26,Mamou,350
+V430,Souris Sans Fil,Informatique,7,15,2026-03-06,Faranah,105
+V431,Imprimante,Informatique,4,120,2026-04-13,Labe,480
+V432,Souris Sans Fil,Informatique,1,15,2026-03-24,Mamou,15
+V433,Clavier,Informatique,9,35,2026-04-30,Kindia,315
+V434,Camera,Electronique,2,200,2026-02-06,Kindia,400
+V435,Imprimante,Informatique,5,120,2026-02-27,Labe,600
+V436,Tablette,Electronique,2,250,2026-04-27,Kankan,500
+V437,Disque Dur,Informatique,6,80,2026-04-30,Conakry,480
+V438,Tablette,Electronique,1,250,2026-02-20,Boke,250
+V439,Casque Audio,Accessoires,7,25,2026-01-11,Boke,175
+V440,Casque Audio,Accessoires,1,25,2026-02-10,Kindia,25
+V441,Clavier,Informatique,3,35,2026-01-18,Conakry,105
+V442,Souris Sans Fil,Informatique,8,15,2026-03-31,Labe,120
+V443,Disque Dur,Informatique,8,80,2026-03-20,Conakry,640
+V444,Telephone,Electronique,1,300,2026-02-02,Kankan,300
+V445,Imprimante,Informatique,9,120,2026-05-01,Faranah,1080
+V446,Telephone,Electronique,5,300,2026-01-31,Nzerekore,1500
+V447,Telephone,Electronique,1,300,2026-01-31,Faranah,300
+V448,Chargeur,Accessoires,8,10,2026-01-09,Kindia,80
+V449,Disque Dur,Informatique,10,80,2026-03-10,Conakry,800
+V450,Camera,Electronique,10,200,2026-01-31,Labe,2000
+V451,Souris Sans Fil,Informatique,7,15,2026-01-01,Boke,105
+V452,Casque Audio,Accessoires,10,25,2026-02-23,Labe,250
+V453,Telephone,Electronique,9,300,2026-02-16,Kindia,2700
+V454,Camera,Electronique,9,200,2026-03-06,Conakry,1800
+V455,Tablette,Electronique,8,250,2026-01-06,Faranah,2000
+V456,Clavier,Informatique,5,35,2026-04-06,Conakry,175
+V457,Clavier,Informatique,2,35,2026-02-14,Kankan,70
+V458,Telephone,Electronique,10,300,2026-04-05,Boke,3000
+V459,Imprimante,Informatique,1,120,2026-02-15,Boke,120
+V460,Imprimante,Informatique,8,120,2026-03-31,Mamou,960
+V461,Imprimante,Informatique,3,120,2026-01-09,Mamou,360
+V462,Ordinateur Portable,Informatique,5,450,2026-01-26,Conakry,2250
+V463,Casque Audio,Accessoires,1,25,2026-02-10,Nzerekore,25
+V464,Camera,Electronique,7,200,2026-04-15,Mamou,1400
+V465,Souris Sans Fil,Informatique,1,15,2026-04-07,Kankan,15
+V466,Souris Sans Fil,Informatique,6,15,2026-04-21,Conakry,90
+V467,Clavier,Informatique,5,35,2026-01-16,Boke,175
+V468,Tablette,Electronique,7,250,2026-04-06,Mamou,1750
+V469,Tablette,Electronique,6,250,2026-01-24,Mamou,1500
+V470,Disque Dur,Informatique,6,80,2026-04-29,Nzerekore,480
+V471,Telephone,Electronique,7,300,2026-01-11,Faranah,2100
+V472,Chargeur,Accessoires,3,10,2026-03-11,Nzerekore,30
+V473,Clavier,Informatique,2,35,2026-01-11,Boke,70
+V474,Souris Sans Fil,Informatique,5,15,2026-02-27,Faranah,75
+V475,Imprimante,Informatique,8,120,2026-02-14,Mamou,960
+V476,Ordinateur Portable,Informatique,6,450,2026-03-20,Faranah,2700
+V477,Souris Sans Fil,Informatique,1,15,2026-01-10,Faranah,15
+V478,Clavier,Informatique,9,35,2026-04-13,Labe,315
+V479,Ordinateur Portable,Informatique,3,450,2026-04-19,Mamou,1350
+V480,Ordinateur Portable,Informatique,3,450,2026-01-09,Kankan,1350
+V481,Clavier,Informatique,6,35,2026-02-19,Conakry,210
+V482,Chargeur,Accessoires,3,10,2026-03-28,Mamou,30
+V483,Clavier,Informatique,6,35,2026-02-26,Kindia,210
+V484,Chargeur,Accessoires,3,10,2026-03-09,Boke,30
+V485,Tablette,Electronique,6,250,2026-03-25,Nzerekore,1500
+V486,Casque Audio,Accessoires,2,25,2026-01-04,Labe,50
+V487,Disque Dur,Informatique,9,80,2026-02-19,Kindia,720
+V488,Souris Sans Fil,Informatique,5,15,2026-04-01,Mamou,75
+V489,Casque Audio,Accessoires,10,25,2026-02-06,Mamou,250
+V490,Casque Audio,Accessoires,2,25,2026-01-18,Kindia,50
+V491,Disque Dur,Informatique,3,80,2026-04-26,Mamou,240
+V492,Telephone,Electronique,6,300,2026-03-27,Boke,1800
+V493,Telephone,Electronique,9,300,2026-03-11,Nzerekore,2700
+V494,Souris Sans Fil,Informatique,3,15,2026-04-02,Labe,45
+V495,Clavier,Informatique,9,35,2026-01-29,Kindia,315
+V496,Casque Audio,Accessoires,3,25,2026-01-31,Mamou,75
+V497,Ordinateur Portable,Informatique,6,450,2026-03-12,Boke,2700
+V498,Disque Dur,Informatique,9,80,2026-01-17,Kindia,720
+V499,Telephone,Electronique,5,300,2026-02-20,Mamou,1500
+V500,Camera,Electronique,7,200,2026-04-09,Faranah,1400
